@@ -1,0 +1,144 @@
+*{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, hwb(328 8% 0%) 0%, hsl(330, 100%, 71%) 50%, hsl(350, 100%, 88%) 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            overflow-y: auto;
+            padding: 50px 20px;
+        }
+
+
+        .container {
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        
+        .celebration {
+            font-size: 4rem;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 4rem;
+            color: #fff;
+            margin-bottom: 20px;
+            text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .subtitle {
+            font-size: 1.8rem;
+            color: #fff;
+            margin-bottom: 40px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .mainpara {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 25px;
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+            max-width: 600px;
+            margin: 30px auto;
+            border: 4px solid #ff1493;
+        }
+
+        .mainpara p {
+            font-size: 1.3rem;
+            color: #ff1493;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .hearts-decoration {
+            font-size: 2rem;
+            margin: 30px 0;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        button {
+            padding: 15px 35px;
+            font-size: 1.1rem;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            background: linear-gradient(135deg, #ff1493 0%, #ff69b4 100%);
+            color: white;
+            box-shadow: 0 8px 20px rgba(255, 20, 147, 0.4);
+        }
+
+        button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(255, 20, 147, 0.7);
+        }
+
+        button:active {
+            transform: translateY(-2px);
+        }
+
+        .back-link {
+            margin-top: 40px;
+        }
+
+        a {
+            color: #fff;
+            font-size: 1rem;
+            text-decoration: none;
+            padding: 10px 20px;
+            border: 2px solid #fff;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        a:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: scale(1.05);
+        }
+
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            .subtitle {
+                font-size: 1.3rem;
+            }
+
+            .mainpara {
+                padding: 25px;
+                margin: 20px;
+            }
+
+            .mainpara p {
+                font-size: 1.1rem;
+            }
+
+            .celebration {
+                font-size: 3rem;
+            }
+        }
